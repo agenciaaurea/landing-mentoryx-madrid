@@ -12,7 +12,7 @@ body{margin:0;background:#070B16}
 a{color:#E9C87C}a:hover{color:#F6E2B0}
 h1,h2,h3,p{margin:0}
 a:focus-visible,summary:focus-visible{outline:3px solid #F6E2B0;outline-offset:3px}
-.hm{display:none}@media (max-width:760px){.hd{display:none}.hm{display:block}.sticky-cta{display:flex!important}}
+.hm{display:none}@media (max-width:760px){.hd{display:none}.hm{display:block}.sticky-cta{display:flex!important}.hero{min-height:0!important}.herocontent{padding-top:28px!important;padding-bottom:48px!important}.heroimg{object-position:50% 70%}}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .ticker{animation:tick 38s linear infinite}
 @media (prefers-reduced-motion:reduce){.ticker{animation:none}}
@@ -34,9 +34,9 @@ details[open] .plus{transform:rotate(45deg)}
 </div>
 
 <!-- HERO -->
-<section style="position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden">
+<section class="hero" style="position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden">
 <img class="hd" src="img/hero.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
-<img class="hm" src="img/herov.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<img class="hm heroimg" src="img/herov.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,22,0.15) 0%,rgba(7,11,22,0.2) 30%,rgba(7,11,22,0.82) 62%,#070B16 100%)"></div>
 <div class="hd" aria-hidden="true" style="position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(7,11,22,0.85) 0%,rgba(7,11,22,0.55) 35%,rgba(7,11,22,0) 60%)"></div>
 <div class="hd" style="position:absolute;right:max(0px,calc(50% - 700px));bottom:0;width:min(46%,640px);height:80%;z-index:1">
@@ -48,21 +48,20 @@ details[open] .plus{transform:rotate(45deg)}
 <span style="background:linear-gradient(180deg,#F1D58E,#C99A4A);color:#1A1205;font-weight:800;font-size:14px;letter-spacing:0.12em;text-transform:uppercase;padding:9px 20px;border-radius:999px;white-space:nowrap">Estratega de marca · Anfitriona</span>
 </div>
 </div>
-<div style="position:relative;z-index:2;width:100%;max-width:1280px;margin:0 auto;padding:96px 20px 48px;display:flex;flex-direction:column;gap:20px">
+<div class="herocontent" style="position:relative;z-index:2;width:100%;max-width:1280px;margin:0 auto;padding:96px 20px 48px;display:flex;flex-direction:column;gap:20px">
 <p style="font-size:15px;font-weight:700;color:#E9C87C">Mentoryx · Delegación de Madrid presenta el evento más esperado de principio de año</p>
-<div class="hm" style="position:relative;height:300px;margin:0 -20px">
-<div aria-hidden="true" style="position:absolute;left:15%;right:15%;top:8%;bottom:10%;border-radius:50%;background:radial-gradient(closest-side,rgba(233,200,124,0.32),rgba(233,200,124,0))"></div>
-<img src="img/ponentes/isabel.webp" alt="Isabel Gaviria" style="position:absolute;left:50%;bottom:0;height:100%;width:auto;max-width:none;transform:translateX(-50%)">
-<div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(180deg,rgba(7,11,22,0),#070B16)"></div>
-<div style="position:absolute;left:0;right:0;bottom:8px;display:flex;flex-direction:column;align-items:center;gap:8px">
-<p style="font-family:Archivo,sans-serif;font-stretch:120%;font-weight:900;font-size:34px;line-height:0.95;text-transform:uppercase;text-align:center">Isabel Gaviria</p>
-<span style="background:linear-gradient(180deg,#F1D58E,#C99A4A);color:#1A1205;font-weight:800;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;padding:7px 14px;border-radius:999px">Estratega de marca · Anfitriona</span>
-</div>
-</div>
 <h1 style="font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;line-height:0.86;letter-spacing:-0.01em;text-transform:uppercase">
 <span style="display:block;font-size:clamp(40px,10vw,150px)">Expansión</span>
 <span class="gold" style="display:block;font-size:clamp(92px,17vw,250px);line-height:0.82">2027</span>
 </h1>
+<div class="hm" style="position:relative;height:320px;margin:-72px -20px 0">
+<div aria-hidden="true" style="position:absolute;left:15%;right:15%;top:8%;bottom:10%;border-radius:50%;background:radial-gradient(closest-side,rgba(233,200,124,0.32),rgba(233,200,124,0))"></div>
+<img src="img/ponentes/isabel.webp" alt="Isabel Gaviria" style="position:absolute;left:50%;bottom:0;height:100%;width:auto;max-width:none;transform:translateX(-50%)">
+<div style="position:absolute;left:0;right:0;bottom:8px;display:flex;flex-direction:column;align-items:center;gap:8px">
+<p style="font-family:Archivo,sans-serif;font-stretch:120%;font-weight:900;font-size:34px;line-height:0.95;text-transform:uppercase;text-align:center;text-shadow:0 4px 24px rgba(0,0,0,0.85),0 0 4px rgba(0,0,0,0.6)">Isabel Gaviria</p>
+<span style="background:linear-gradient(180deg,#F1D58E,#C99A4A);color:#1A1205;font-weight:800;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;padding:7px 14px;border-radius:999px">Estratega de marca · Anfitriona</span>
+</div>
+</div>
 <p style="font-family:Archivo,sans-serif;font-stretch:100%;font-weight:700;font-size:clamp(24px,3.2vw,42px);line-height:1.1;max-width:760px">Redefine tu visión. Eleva tu liderazgo. Expande tu negocio.</p>
 <p style="font-size:clamp(17px,1.5vw,20px);line-height:1.55;max-width:640px;color:#D9D2C3">No empieces otro año con propósitos. Empiézalo con estrategia: un día en Madrid con ocho expertos que trabajan cada día lo que enseñan.</p>
 <div style="display:flex;flex-wrap:wrap;gap:8px">
@@ -85,12 +84,12 @@ details[open] .plus{transform:rotate(45deg)}
 </div>
 
 <div style="width:72px;padding:10px 0;text-align:center;border-radius:14px;background:rgba(245,239,227,0.08);border:1px solid rgba(233,200,124,0.35);backdrop-filter:blur(8px)">
-<div style="font-family:Archivo,sans-serif;font-stretch:110%;font-weight:800;font-size:30px;line-height:1" data-cd="2">20</div>
+<div style="font-family:Archivo,sans-serif;font-stretch:110%;font-weight:800;font-size:30px;line-height:1" data-cd="2">18</div>
 <div style="font-size:12px;color:#CFC6B4;margin-top:4px">min</div>
 </div>
 
 <div style="width:72px;padding:10px 0;text-align:center;border-radius:14px;background:rgba(245,239,227,0.08);border:1px solid rgba(233,200,124,0.35);backdrop-filter:blur(8px)">
-<div style="font-family:Archivo,sans-serif;font-stretch:110%;font-weight:800;font-size:30px;line-height:1" data-cd="3">24</div>
+<div style="font-family:Archivo,sans-serif;font-stretch:110%;font-weight:800;font-size:30px;line-height:1" data-cd="3">23</div>
 <div style="font-size:12px;color:#CFC6B4;margin-top:4px">seg</div>
 </div>
 
